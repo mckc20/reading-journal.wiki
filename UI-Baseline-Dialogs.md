@@ -143,3 +143,7 @@ Blank new-chat form. No contact was selected, and no chat was created. The mark_
 | <a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-catalogue-2026-11-14/dialog-add-chat-phone.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-catalogue-2026-11-14/dialog-add-chat-phone.png" alt="Add Chat dialog phone" width="220"></a> | <a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-catalogue-2026-11-14/dialog-add-chat-tablet.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-catalogue-2026-11-14/dialog-add-chat-tablet.png" alt="Add Chat dialog tablet" width="220"></a> | <a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-catalogue-2026-11-14/dialog-add-chat-desktop.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-catalogue-2026-11-14/dialog-add-chat-desktop.png" alt="Add Chat dialog desktop" width="220"></a> |
 
 **Redesign mapping:** Pending. Evaluate shared components, hierarchy, spacing, responsive transitions, and interaction changes during the design analysis.
+
+## Active reading supplement
+
+[Home with Currently Reading, Reading book details, and progress dialogs](UI-Baseline-Reading-Progress) are now captured at all three sizes. These additional states preserve the original captures above.

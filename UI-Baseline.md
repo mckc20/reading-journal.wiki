@@ -1,19 +1,21 @@
 The current interface baseline supports the redesign by recording pages, responsive layouts, forms, and representative states from the live app.
 
-**Captured:** 14 November 2026. **Coverage:** 59 page, tab, and form states, each represented at phone, tablet, and desktop widths. This is a first-pass baseline, not an exhaustive interaction or accessibility audit.
+**Captured:** 14 November 2026. **Coverage:** 64 page, tab, and form states (59 original states plus five active-reading supplement states), each represented at phone, tablet, and desktop widths. This is a first-pass baseline, not an exhaustive interaction or accessibility audit.
 
 ## Browse the catalogue
 
 | Feature group | States | Catalogue |
 | --- | ---: | --- |
-| Library and search | 5 | [Library and search](UI-Baseline-Library) |
+| Library and search | 6 | [Library and search](UI-Baseline-Library) |
 | Authors series and genres | 10 | [Authors series and genres](UI-Baseline-Collections) |
-| Book details and reading analytics | 7 | [Book details and reading analytics](UI-Baseline-Reading) |
+| Book details and reading analytics | 8 | [Book details and reading analytics](UI-Baseline-Reading) |
 | Journals quotes and composition | 7 | [Journals quotes and composition](UI-Baseline-Journals) |
 | Discover and monthly wrap ups | 4 | [Discover and monthly wrap ups](UI-Baseline-Discover-and-Wrap-ups) |
 | Account settings and messages | 13 | [Account settings and messages](UI-Baseline-Account-and-Messages) |
 | Help authentication and errors | 6 | [Help authentication and errors](UI-Baseline-Help-and-Authentication) |
-| Dialogs and responsive forms | 7 | [Dialogs and responsive forms](UI-Baseline-Dialogs) |
+| Dialogs and responsive forms | 10 | [Dialogs and responsive forms](UI-Baseline-Dialogs) |
+
+[Active-reading supplement](UI-Baseline-Reading-Progress) — Home, Reading book details, and three progress-dialog states. Original Up Next captures remain available for comparison.
 
 ## Capture method
 
@@ -30,7 +32,7 @@ The current interface baseline supports the redesign by recording pages, respons
 
 ## Remaining coverage
 
-- Reading-progress dialog: no currently Reading book in the captured account. Requires controlled sample data or a suitable existing book.
+- Reading-progress save, completion, validation and error states remain untested. Default, finished-time and blank-entry dialog states are now captured in the [active-reading supplement](UI-Baseline-Reading-Progress).
 - Dark theme and breakpoint-boundary checks.
 - Open navigation, notifications, action menus, search results, sorting selections, bulk selection, and additional tabs or view modes.
 - Destructive confirmations, duplicate handling, attachment flows, scanner/camera permissions, valid password recovery, and success/error/validation states.

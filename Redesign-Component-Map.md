@@ -93,6 +93,12 @@ Label and text input in the blank Add Book form.
 ISBN / Book title tabs. This example is the Tabs control; author and genre selectors have additional behavior.
 
 
+<a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/page-picker.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/page-picker.png" alt="Progress page wheel picker" width="380"></a>
+
+<a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/time-pickers.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/time-pickers.png" alt="Progress hour and minute wheel pickers" width="380"></a>
+
+ScrollWheelPicker examples from the progress dialog. These are scrollable numeric controls, not the ordinary Select primitive. Their input and accessibility behavior still needs review.
+
 **Current implementation:** `src/components/ui/` plus author/genre selectors
 
 **Proposed treatment:** Reuse primitives and define consistent field composition
@@ -159,6 +165,10 @@ BookCover in the Home shelf, including its Up Next badge. Fallback, failed image
 
 BookStatus rendered inside the cover: Up Next. This is one of the seven statuses, not the book-details status selector.
 
+<a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/reading-badge.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/reading-badge.png" alt="Reading status badge" width="59"></a>
+
+Additional live example: Reading, captured after the user changed the book status.
+
 
 **Current implementation:** [src/components/reading-journal/BookStatus.tsx](https://github.com/mckc20/reading-journal/blob/74f1c841eb7aacf764142fa40c0512429b13a47e/src/components/reading-journal/BookStatus.tsx)
 
@@ -176,6 +186,10 @@ Read-only BookRating stars in a monthly report.
 <a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/component-map-2026-11-14/detail-progress.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/component-map-2026-11-14/detail-progress.png" alt="detail progress" width="640"></a>
 
 Context example: book-details progress composition. This uses the Progress primitive; it is not an isolated rendering of the BookProgress wrapper.
+
+<a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/book-progress-desktop.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/book-progress-desktop.png" alt="Actual BookProgress at zero percent" width="275"></a>
+
+Actual BookProgress from the currently-reading Home card. At 0%, it is a thin unfilled track. See the complete card above its quick action for label context.
 
 
 **Current implementation:** `BookRating` and `BookProgress` in `components/reading-journal/`
@@ -199,13 +213,31 @@ Complete BookCard on Home, including BookCardContent and BookCover.
 
 ### Quick reading action
 
-**Screenshot gap:** no currently Reading book was available in the baseline account. This action is not illustrated by a different control. Capture the real CurrentlyReadingBookCard and progress dialog with a suitable book or controlled local sample data.
+**Gap filled:** The Final Empire is now Reading at 0 / 647 pages. These are actual Home-card and progress-dialog captures, not substitutes. [All three responsive sizes and optional sections](UI-Baseline-Reading-Progress).
+
+<a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/reading-card-phone.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/reading-card-phone.png" alt="CurrentlyReadingBookCard on phone" width="169"></a>
+
+CurrentlyReadingBookCard on phone, including its BookProgress bar and Update Progress Button.
+
+<a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/reading-card-desktop.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/reading-card-desktop.png" alt="CurrentlyReadingBookCard on desktop" width="275"></a>
+
+The wider card also shows 0 / 647 pages.
+
+<a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/progress-default-phone-dialog.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/progress-default-phone-dialog.png" alt="Default reading progress dialog" width="358"></a>
+
+ReadingProgressDialog opened directly from Home. Page 1 is a draft suggestion; the saved page remains 0.
+
+<a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/progress-entry-phone-scroll-1.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/reading-progress-2026-11-14/progress-entry-phone-scroll-1.png" alt="Expanded progress journal entry scroll capture" width="260"></a>
+
+Expanded journal-entry form and both Save/Cancel action areas. Their responsibilities need clear labels and layout; neither Save action was activated.
 
 **Current implementation:** [src/components/CurrentlyReadingBookCard.tsx](https://github.com/mckc20/reading-journal/blob/74f1c841eb7aacf764142fa40c0512429b13a47e/src/components/CurrentlyReadingBookCard.tsx); `ReadingProgressDialog`
 
 **Proposed treatment:** Keep progress task distinct from opening details; review interaction nesting
 
-**Examples to verify:** Navigation versus update, save, cancel, finish transition
+**Observed:** Home shortcut opens the dialog; Cancel closes the default form; Escape closes expanded forms; the recorded page remains 0.
+
+**Examples still to verify:** Saved session, completed-book transition, validation/error handling, nested-entry persistence, keyboard and touch.
 
 ### Author and series summaries
 

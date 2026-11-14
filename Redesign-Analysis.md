@@ -24,7 +24,7 @@ The current reading identity is also coherent: book-cover imagery, serif heading
 
 **Interpretation:** The current hierarchy favors browsing and book identity. It may add scrolling for a user who opens the page to begin or record reading. This is an action-placement concern, not a requirement to remove all page scrolling.
 
-**Proposed:** Compare a smaller phone cover/header with a prominent in-flow action against a persistent reading action. Avoid adding another fixed bar until its relationship with bottom navigation is designed. Validate using Up Next, Reading, Paused, and Finished examples; the baseline did not capture an active Reading example. **Priority:** Early design review.
+**Proposed:** Compare a smaller phone cover/header with a prominent in-flow action against a persistent reading action. Avoid adding another fixed bar until its relationship with bottom navigation is designed. Validate using Up Next, Reading, Paused, and Finished examples; the original baseline lacked Reading, but the [active-reading supplement](UI-Baseline-Reading-Progress) now captures it. Update Progress is also below the initial phone detail viewport, while Home exposes it directly on the card. **Priority:** Early design review.
 
 ### F02 Give tablet an explicit layout contract
 
@@ -81,6 +81,14 @@ The current reading identity is also coherent: book-cover imagery, serif heading
 **Implemented:** Shared controls include focus and disabled styling, and book cards handle keyboard activation. The currently-reading card can combine a card action with a progress button. One Add Book capture produced a missing-dialog-description warning. See [src/components/CurrentlyReadingBookCard.tsx](https://github.com/mckc20/reading-journal/blob/74f1c841eb7aacf764142fa40c0512429b13a47e/src/components/CurrentlyReadingBookCard.tsx), [src/components/ui/dialog.tsx](https://github.com/mckc20/reading-journal/blob/74f1c841eb7aacf764142fa40c0512429b13a47e/src/components/ui/dialog.tsx), and [pilot coverage](UI-Baseline-Pilot#coverage-and-follow-up).
 
 **Proposed:** Review nested interactive controls, accessible names/descriptions, focus return, error announcements, and destructive actions. Use focused keyboard and screen-reader checks. These observations are review targets, not a completed accessibility audit. **Priority:** Part of each component's acceptance criteria.
+
+### F11 Distinguish entry saving from progress saving
+
+**Observed:** Expanding Add Entry inside Update Progress adds an editor and a second Save/Cancel pair. At the captured phone scroll position, the entry action bar crosses the editor area. [Evidence: expanded progress entry](UI-Baseline-Reading-Progress#update-progress--entry).
+
+**Implemented:** ReadingProgressPanel embeds JournalEntryForm. The journal form has its own persistence path and callbacks; the outer form creates the reading log when its Save action is used. See [ReadingProgressPanel.tsx](https://github.com/mckc20/reading-journal/blob/74f1c841eb7aacf764142fa40c0512429b13a47e/src/components/ReadingProgressPanel.tsx) and [AddJournalEntryDialog.tsx](https://github.com/mckc20/reading-journal/blob/74f1c841eb7aacf764142fa40c0512429b13a47e/src/components/AddJournalEntryDialog.tsx).
+
+**Proposed:** Give the actions explicit names, such as Save entry and Save progress, and decide whether the entry is an independent save or part of one combined submission. Place actions so they do not obstruct the editor. Specify what cancellation does after an entry has already been saved. Saving, rollback, and failure outcomes were not exercised against the live account. **Priority:** Alongside the long-form and save-contract decisions.
 
 ## Order of work
 

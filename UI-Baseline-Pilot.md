@@ -150,7 +150,7 @@ Viewport screenshots preserve the initial visible screen. Full-page captures sup
 
 Completed: nine initial viewport captures and six supplemental full-page captures. Captures were taken after a 700ms resize settling pause; fonts and book-detail images were awaited for initial page capture. Full-page images document below-fold content but do not represent one visible viewport.
 
-The reading-progress dialog was replaced by Add Book because this account had no currently reading book. Source inspection confirmed that Start Reading changes status before opening progress. Capture progress later using controlled local data or an existing Reading book.
+The reading-progress dialog was replaced by Add Book because this account had no currently reading book. Source inspection confirmed that Start Reading changes status before opening progress. This historical pilot gap is now covered by the [active-reading supplement](UI-Baseline-Reading-Progress), after the user changed The Final Empire to Reading.
 
 Not covered: dark mode, open navigation, secondary Add Book fields, dialog scroll positions, title lookup, validation, missing covers, loading/error states, keyboard and touch behavior, or breakpoint boundary checks. These remain catalogue tasks, not verified behavior.
 

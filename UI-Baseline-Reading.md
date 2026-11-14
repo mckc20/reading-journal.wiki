@@ -273,3 +273,7 @@ Capture 1 of 1
 </details>
 
 **Redesign mapping:** Pending. Evaluate shared components, hierarchy, spacing, responsive transitions, and interaction changes during the design analysis.
+
+## Active reading supplement
+
+[Home with Currently Reading, Reading book details, and progress dialogs](UI-Baseline-Reading-Progress) are now captured at all three sizes. These additional states preserve the original captures above.
