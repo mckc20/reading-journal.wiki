@@ -47,3 +47,9 @@ Redirects and aliases are represented by their destination screens: legacy serie
 Storybook is a proposed next step for developing and reviewing reusable components with controlled sample data and explicit variants. It is not installed as part of this capture work. Start with foundations, buttons, forms, book cards, and dialogs; retain this catalogue as the reference for full-page composition.
 
 [Original pilot catalogue](UI-Baseline-Pilot)
+
+## Redesign analysis
+
+[Findings and priorities](Redesign-Analysis) · [Component map](Redesign-Component-Map) · [Decision log](Redesign-Decisions)
+
+The analysis is maintained separately so the baseline captures remain a reference for the starting interface.
