@@ -30,19 +30,43 @@ Viewport screenshots preserve the initial visible screen. Full-page captures sup
 
 [![Home, phone viewport](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/home-phone.png)](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/home-phone.png)
 
-[Full-page capture](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/home-phone-full.png)
+<details><summary>Full-page capture</summary>
+
+!<details><summary>Full-page capture</summary>
+
+![Full-page capture](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/home-phone-full.png)
+
+</details>
+
+</details>
 
 ### Tablet · 834 × 1194
 
 [![Home, tablet viewport](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/home-tablet.png)](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/home-tablet.png)
 
-[Full-page capture](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/home-tablet-full.png)
+<details><summary>Full-page capture</summary>
+
+!<details><summary>Full-page capture</summary>
+
+![Full-page capture](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/home-tablet-full.png)
+
+</details>
+
+</details>
 
 ### Desktop · 1440 × 900
 
 [![Home, desktop viewport](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/home-desktop.png)](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/home-desktop.png)
 
-[Full-page capture](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/home-desktop-full.png)
+<details><summary>Full-page capture</summary>
+
+!<details><summary>Full-page capture</summary>
+
+![Full-page capture](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/home-desktop-full.png)
+
+</details>
+
+</details>
 
 ## BOOK-01 · Book details — The Final Empire
 
@@ -60,19 +84,43 @@ Viewport screenshots preserve the initial visible screen. Full-page captures sup
 
 [![Book details — The Final Empire, phone viewport](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/book-details-phone.png)](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/book-details-phone.png)
 
-[Full-page capture](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/book-details-phone-full.png)
+<details><summary>Full-page capture</summary>
+
+!<details><summary>Full-page capture</summary>
+
+![Full-page capture](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/book-details-phone-full.png)
+
+</details>
+
+</details>
 
 ### Tablet · 834 × 1194
 
 [![Book details — The Final Empire, tablet viewport](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/book-details-tablet.png)](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/book-details-tablet.png)
 
-[Full-page capture](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/book-details-tablet-full.png)
+<details><summary>Full-page capture</summary>
+
+!<details><summary>Full-page capture</summary>
+
+![Full-page capture](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/book-details-tablet-full.png)
+
+</details>
+
+</details>
 
 ### Desktop · 1440 × 900
 
 [![Book details — The Final Empire, desktop viewport](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/book-details-desktop.png)](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/book-details-desktop.png)
 
-[Full-page capture](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/book-details-desktop-full.png)
+<details><summary>Full-page capture</summary>
+
+!<details><summary>Full-page capture</summary>
+
+![Full-page capture](https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/baseline-2026-11-14/book-details-desktop-full.png)
+
+</details>
+
+</details>
 
 ## DIALOG-01 · Add Book — initial ISBN state
 
