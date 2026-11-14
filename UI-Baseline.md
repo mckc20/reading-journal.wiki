@@ -1,12 +1,12 @@
 The current interface baseline supports the redesign by recording pages, responsive layouts, forms, and representative states from the live app.
 
-**Captured:** 14 November 2026. **Coverage:** 64 page, tab, and form states (59 original states plus five active-reading supplement states), each represented at phone, tablet, and desktop widths. This is a first-pass baseline, not an exhaustive interaction or accessibility audit.
+**Captured:** 14 November 2026. **Coverage:** 65 page, tab, form, and menu states (59 original states plus five active-reading states and the open Add menu), each represented at phone, tablet, and desktop widths. This is a first-pass baseline, not an exhaustive interaction or accessibility audit.
 
 ## Browse the catalogue
 
 | Feature group | States | Catalogue |
 | --- | ---: | --- |
-| Library and search | 6 | [Library and search](UI-Baseline-Library) |
+| Library and search | 7 | [Library and search](UI-Baseline-Library) |
 | Authors series and genres | 10 | [Authors series and genres](UI-Baseline-Collections) |
 | Book details and reading analytics | 8 | [Book details and reading analytics](UI-Baseline-Reading) |
 | Journals quotes and composition | 7 | [Journals quotes and composition](UI-Baseline-Journals) |
@@ -16,6 +16,8 @@ The current interface baseline supports the redesign by recording pages, respons
 | Dialogs and responsive forms | 10 | [Dialogs and responsive forms](UI-Baseline-Dialogs) |
 
 [Active-reading supplement](UI-Baseline-Reading-Progress) — Home, Reading book details, and three progress-dialog states. Original Up Next captures remain available for comparison.
+
+[Add-menu supplement](UI-Baseline-Add-Menu) — the global creation launcher in light/dark styles at all three sizes.
 
 ## Capture method
 
@@ -33,8 +35,8 @@ The current interface baseline supports the redesign by recording pages, respons
 ## Remaining coverage
 
 - Reading-progress save, completion, validation and error states remain untested. Default, finished-time and blank-entry dialog states are now captured in the [active-reading supplement](UI-Baseline-Reading-Progress).
-- Dark theme and breakpoint-boundary checks.
-- Open navigation, notifications, action menus, search results, sorting selections, bulk selection, and additional tabs or view modes.
+- Full-app dark-theme and breakpoint-boundary checks. The Add-menu supplement includes dark examples for that control only.
+- Expanded navigation drawer, notifications, other action menus, search results, sorting selections, bulk selection, and additional tabs or view modes. The global Add menu is now captured.
 - Destructive confirmations, duplicate handling, attachment flows, scanner/camera permissions, valid password recovery, and success/error/validation states.
 - More populated and empty examples for entity-specific views. Parameterized routes are represented by selected records, not every record.
 - Messages mobile conversation view and internal chat scroll positions. Current Messages captures document the initial responsive layout.

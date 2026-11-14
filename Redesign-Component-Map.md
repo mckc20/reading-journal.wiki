@@ -310,6 +310,22 @@ Composed phone bottom navigation. The drawer is a separate state.
 
 **Baseline evidence:** [Library](UI-Baseline-Library)
 
+### Add action menu
+
+<a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/add-menu-2026-11-14/add-menu-dark-desktop-component.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/add-menu-2026-11-14/add-menu-dark-desktop-component.png" alt="Dark desktop Add menu and trigger" width="220"></a>
+
+Header Add trigger and its open Book / Author / Series panel, in dark style.
+
+<a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/add-menu-2026-11-14/add-menu-light-phone-component.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/add-menu-2026-11-14/add-menu-light-phone-component.png" alt="Light phone Add drop-up and trigger" width="222"></a>
+
+Phone Add trigger and panel above bottom navigation. [Light/dark examples at all three sizes](UI-Baseline-Add-Menu).
+
+**Current implementation:** [AppLayout.tsx](https://github.com/mckc20/reading-journal/blob/74f1c841eb7aacf764142fa40c0512429b13a47e/src/components/AppLayout.tsx): `AddMenuPanel`, `DesktopAddButtonMenu`, and `MobileBottomNav`. This custom composed control launches the separately documented creation dialogs.
+
+**Proposed treatment:** Design its trigger, panel, placement and dismissal together with app navigation; retain clear destination labels.
+
+**Examples to verify:** Click and hover opening, Escape/outside dismissal, keyboard navigation, focus across dialog launches, touch, and light/dark presentation. Capture covered opening and Escape dismissal; other interaction outcomes remain unverified.
+
 ### Exploration toolbar
 
 <a href="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/component-map-2026-11-14/library-toolbar.png"><img src="https://raw.githubusercontent.com/wiki/mckc20/reading-journal/assets/component-map-2026-11-14/library-toolbar.png" alt="library toolbar" width="640"></a>

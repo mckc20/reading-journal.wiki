@@ -197,3 +197,7 @@ Capture 1 of 1
 ## Active reading supplement
 
 [Home with Currently Reading, Reading book details, and progress dialogs](UI-Baseline-Reading-Progress) are now captured at all three sizes. These additional states preserve the original captures above.
+
+## Global Add menu
+
+[The open Add menu](UI-Baseline-Add-Menu) is captured separately from its destination dialogs, in light/dark styles at all three widths.
